@@ -49,7 +49,7 @@ Finally we're ready to build the project by defining an Action directly in the W
 Commit this change and push the branch to Github.
 
 ```
-commit -am 'Create workflow to build Pull Requests'
+git commit -am 'Create workflow to build Pull Requests'
 git push -u origin HEAD
 ```
 
