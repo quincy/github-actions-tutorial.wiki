@@ -44,3 +44,4 @@ git push -u origin HEAD
 
 Visit your Github forked repository and create the Pull Request with the `main` branch as the merge target.  Now, if you visit the Actions tab in the repository you will see that your new Workflow is being run.
 
+Continue learning by [Uploading an Artifact to Github Packages](Upload-an-Artifact-to-Gtihub-Packages).
