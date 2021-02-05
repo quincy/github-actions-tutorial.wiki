@@ -12,7 +12,7 @@ name: Build new PR with Maven
 on:
 
   pull_request:
-    branches: [ $default-branch ]
+    branches: [ main ]
 
 jobs:
   build:
@@ -28,17 +28,6 @@ jobs:
     - name: Build with Maven
       run: mvn -B package --file pom.xml
 ```
-
-Notice, in the previous Workflow we created we had these events defined:
-```yaml
-on:
-  push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
-```
-
-In the new workflow, instead of referencing the `main` branch, we're using `$default-branch`.  This is important for reusability since repositories can use any name they like for the default branch.  This is also the first example of using a variable in a Workflow.  We'll see more of this as we continue learning.
 
 In our new Workflow we start with the `actions/checkout@v2` Action.  Actions that start with `actions/` are from the [Github Actions](https://github.com/actions) repository.  Since these are provided by Github, it's pretty safe to assume tags aren't going to be changed, so it's okay to depend on a `tag` version.  For Actions provided by the community, however, you should always depend directly and a `SHA` in order to prevent having the Action changed to do something malicious.
 
