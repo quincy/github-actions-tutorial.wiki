@@ -43,4 +43,4 @@ It is described in full, [here](https://docs.github.com/en/actions/learn-github-
 When you specify an Action in your workflow, you need to provide the path to find the Action and its version.
 Versions can be specified as `tags`, `branches`, or `SHAs`.
 
-Continue learning by [Creating your first Workflow](../Creating-a-Workflow)
+Continue learning by [Creating your first Workflow](./Creating-a-Workflow)
