@@ -46,3 +46,5 @@ jobs:
 This is a Workflow from Github's own [starter-workflows](https://github.com/actions/starter-workflows/blob/c59b62dee0eae1f9f368b7011cf05c2fc42cf084/ci/blank.yml) repository.
 
 Commit and push this change to Github.  Now visit the Actions tab from your main repository page on Github.  You can see the Workflow running in response to the commit you just pushed.
+
+You've just created your first Workflow.  It doesn't do anything useful, yet, but we'll fix that shortly.
