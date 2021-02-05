@@ -2,7 +2,7 @@ To create a workflow, we need to add a YAML file to the `.github/workflows` dire
 
 Start by [creating a fork of this repository](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo).
 
-In your fork, create the `.gihub/workflows` directory, and then add a file named `first-workflow.yaml` with the following content.
+In your fork, create the `.github/workflows` directory, and then add a file named `first-workflow.yaml` with the following content.
 
 ```yaml
 # This is a basic workflow to help you get started with Actions
