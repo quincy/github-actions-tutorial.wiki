@@ -15,7 +15,7 @@ on:
     branches: [ main ]
 
 jobs:
-  build:
+  build_pr:
 
     runs-on: ubuntu-latest
 
